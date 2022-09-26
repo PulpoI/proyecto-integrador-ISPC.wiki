@@ -1,0 +1,1 @@
+Reunión general para definir las ideas de proyectos. 
