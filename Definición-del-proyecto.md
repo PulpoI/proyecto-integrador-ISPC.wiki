@@ -1,0 +1,1 @@
+13/9 - Reunión general para definir las ideas de proyectos. 
