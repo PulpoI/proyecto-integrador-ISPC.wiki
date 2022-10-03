@@ -1,6 +1,6 @@
 2/10 - Cierre sprint 0
 
-Restrospectiva: (Restrospectiva: https://ideaboardz.com/for/Proyecto%20integrados%20ISPC/4657614)
+Restrospectiva: https://ideaboardz.com/for/Proyecto%20integrados%20ISPC/4657614
 
 Cierre del sprint 0: 
 - Discutimos los puntos del sprint.
