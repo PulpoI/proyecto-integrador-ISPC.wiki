@@ -1,1 +1,1 @@
-Welcome to the proyecto-integrador-ISPC wiki!
+Registro de reuniones grupales
