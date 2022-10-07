@@ -4,5 +4,6 @@ Frontend:
 
 - Header y Footer se modifican en index.html y se replican en todas las páginas.
 - Cada página tiene su hoja de estilos CSS dentro de la carpeta /css. 
-- En styles.css solo van los estilos generales (variables de colores, fuentes, etc)
+- En styles.css solo van los estilos generales (variables de colores, fuentes, etc).
 - Bootstrap es utilizado por CDN. 
+- Nomenclatura: clases con guión medio (ejemplo-de-clase), id con camelCase (ejemploDeId).
