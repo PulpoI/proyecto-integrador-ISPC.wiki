@@ -1,12 +1,23 @@
 06/10 - Se elegió un diseño para el sitio. 
 
-[Diseño en Figma](https://www.figma.com/file/gjo1pcRKLx3biNEkv8mYBq/Angel-Fit-%E2%80%93-A-Web-Kit-for-Gyms-or-Trainers-(Community)?node-id=0%3A1)
+Diseño:
+* [Diseño en Figma](https://www.figma.com/file/gjo1pcRKLx3biNEkv8mYBq/Angel-Fit-%E2%80%93-A-Web-Kit-for-Gyms-or-Trainers-(Community)?node-id=0%3A1)
 
-Otras referencias:
+Otros diseños de referencia:
 
-[Ejemplo 2](https://www.figma.com/file/BK5iOFNtlCUwg9ryYAU8lK/Kron-Fitness-And-Gym-Template-(Community)?node-id=1%3A2)
+* [Ejemplo 2](https://www.figma.com/file/BK5iOFNtlCUwg9ryYAU8lK/Kron-Fitness-And-Gym-Template-(Community)?node-id=1%3A2)
 
-[Ejemplo 3](https://www.figma.com/file/ddSSNRo37scNh6W3d26j4w/Kron-Fitness-Two-And-Gym-Template-(Community)?node-id=1%3A2)
+* [Ejemplo 3](https://www.figma.com/file/ddSSNRo37scNh6W3d26j4w/Kron-Fitness-Two-And-Gym-Template-(Community)?node-id=1%3A2)
+
+* [Ejemplo 4](https://www.figma.com/file/J3ilKXLLbxKWBwIdN66cDA/GymApp-(Community)?node-id=0%3A1)
+
+Páginas de gimnasios: 
+
+* [https://fiter.com/AR](https://fiter.com/AR)
+* [https://www.smartfit.com.ar/](https://www.smartfit.com.ar/)
+
+Plantilla Bootstrap: 
+* [https://startbootstrap.com/previews/modern-business](https://startbootstrap.com/previews/modern-business)
 
 
 
