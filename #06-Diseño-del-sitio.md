@@ -13,7 +13,7 @@ Otros diseños de referencia:
 
 Imagenes para usar: 
 
-*[https://www.pexels.com/es-es/buscar/gym/](https://www.pexels.com/es-es/buscar/gym/)
+* [https://www.pexels.com/es-es/buscar/gym/](https://www.pexels.com/es-es/buscar/gym/)
 
 Páginas de gimnasios: 
 
