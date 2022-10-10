@@ -19,5 +19,10 @@ Páginas de gimnasios:
 Plantilla Bootstrap: 
 * [https://startbootstrap.com/previews/modern-business](https://startbootstrap.com/previews/modern-business)
 
+Backend: 
+Abstracción y Modularización en MVC: 
+* [https://acceso.ispc.edu.ar/mod/forum/discuss.php?d=43844#p92067](https://acceso.ispc.edu.ar/mod/forum/discuss.php?d=43844#p92067)
+
+
 
 
