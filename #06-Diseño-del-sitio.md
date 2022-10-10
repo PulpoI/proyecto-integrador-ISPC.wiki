@@ -11,6 +11,10 @@ Otros diseños de referencia:
 
 * [Ejemplo 4](https://www.figma.com/file/J3ilKXLLbxKWBwIdN66cDA/GymApp-(Community)?node-id=0%3A1)
 
+Imagenes para usar: 
+
+*[https://www.pexels.com/es-es/buscar/gym/](https://www.pexels.com/es-es/buscar/gym/)
+
 Páginas de gimnasios: 
 
 * [https://fiter.com/AR](https://fiter.com/AR)
