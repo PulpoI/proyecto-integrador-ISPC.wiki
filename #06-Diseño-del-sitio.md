@@ -19,6 +19,8 @@ Páginas de gimnasios:
 
 * [https://fiter.com/AR](https://fiter.com/AR)
 * [https://www.smartfit.com.ar/](https://www.smartfit.com.ar/)
+* [https://www.energyclub.cl/energy-club-sports/102](https://www.energyclub.cl/energy-club-sports/102) (Con planes)
+* [https://www.energyfitness.com.mx/compra-on-line](https://www.energyfitness.com.mx/compra-on-line) (Con planes)
 
 Plantilla Bootstrap: 
 * [https://startbootstrap.com/previews/modern-business](https://startbootstrap.com/previews/modern-business)
