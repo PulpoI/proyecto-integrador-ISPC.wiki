@@ -1,5 +1,9 @@
 7/10 - Consideraciones de desarrollo
 
+Github: 
+
+- Clonar y trabajar sobre la rama devs
+
 Frontend: 
 
 - Header y Footer se modifican en index.html y se replican en todas las páginas.
