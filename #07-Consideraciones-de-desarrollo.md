@@ -2,7 +2,8 @@
 
 Github: 
 
-- Clonar y trabajar sobre la rama devs
+- Clonar el repositorio y trabajar sobre la rama devs. 
+- git checkout devs (cambiar a rama devs)
 
 Frontend: 
 
