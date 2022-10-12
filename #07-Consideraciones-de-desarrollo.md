@@ -4,7 +4,7 @@ Github:
 
 - Clonar el repositorio y trabajar sobre la rama devs. 
 - git checkout devs (cambiar a rama devs)
-- git fetch | git pull (actualizar repositorio local)
+- git pull (actualizar repositorio local)
 
 Frontend: 
 
