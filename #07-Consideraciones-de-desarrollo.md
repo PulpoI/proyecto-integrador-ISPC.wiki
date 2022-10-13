@@ -13,6 +13,6 @@ Frontend:
 - En styles.css solo van los estilos generales (variables de colores, fuentes, etc).
 - Bootstrap es utilizado por CDN. 
 - Nomenclatura: clases con guión medio (ejemplo-de-clase), id con camelCase (ejemploDeId).
-
 - Los colores son usados con Bootstrap: dark - white - danger - secondary
+- Todos los títulos, subtitulos y botones van en mayúscula. (class "text-uppercase" de bootstrap)
  
