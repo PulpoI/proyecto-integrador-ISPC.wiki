@@ -29,6 +29,9 @@ Backend:
 Abstracción y Modularización en MVC: 
 * [https://acceso.ispc.edu.ar/mod/forum/discuss.php?d=43844#p92067](https://acceso.ispc.edu.ar/mod/forum/discuss.php?d=43844#p92067)
 
+Deploy: 
+* [https://pulpoi.github.io/proyecto-integrador-ISPC/Vistas/index.html](https://pulpoi.github.io/proyecto-integrador-ISPC/Vistas/index.html)
+
 
 
 
