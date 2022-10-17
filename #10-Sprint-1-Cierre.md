@@ -8,4 +8,3 @@ Cierre del sprint 1:
 
 A realizar: 
 * Reunirnos y dividirn las tareas del sprint 2
-* Asignar las tareas del siguiente sprint.
