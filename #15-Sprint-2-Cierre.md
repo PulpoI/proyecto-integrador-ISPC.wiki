@@ -1,4 +1,4 @@
-17/10 - Cierre sprint 2
+13/11 - Cierre sprint 2
 
 Restrospectiva: https://ideaboardz.com/for/Proyecto%20integrados%20ISPC/4657614
 
