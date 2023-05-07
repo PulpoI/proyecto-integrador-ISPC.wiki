@@ -1,3 +1,4 @@
+24/4
 Se generaron y asignaron las tareas a todos los integrantes del grupo y se subieron al tablero kanban.
 
 
