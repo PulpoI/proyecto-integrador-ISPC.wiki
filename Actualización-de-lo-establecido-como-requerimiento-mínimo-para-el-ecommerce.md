@@ -1,0 +1,2 @@
+El ecommerce debe contar con una tienda con 3 planes para comprar.
+Al elegir un producto se agrega al carrito, el carrito debe poder agregar los items de productos de la tienda, eliminarlos y sumar sus valores, debe contar con un boton de compra. La compra redirige al checkout para ingresar la tarjeta, ver un resumen de la compra y finalizar la compra. 
