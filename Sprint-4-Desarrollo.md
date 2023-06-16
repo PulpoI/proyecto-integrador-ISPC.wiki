@@ -1,0 +1,1 @@
+En este sprint, a pesar de la baja de varios compañero y quedar solo 4 integrantes, pudimos dividirnos las tareas con tiempo utilizando WhatsApp como medio de comunicación donde nos sacamos dudas y ayudamos mutuamente para completar las tareas.
